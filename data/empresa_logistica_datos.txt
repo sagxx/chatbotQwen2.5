@@ -1,0 +1,273 @@
+LOGÍSTICA INTEGRAL S.A. - BASE DE DATOS EMPRESARIAL
+=====================================================================
+Archivo organizado para generación de informes ejecutivos
+Última actualización: 2025-09-19
+=====================================================================
+
+1. INFORMACIÓN CORPORATIVA
+
+1.1 Datos Generales
+1.1.1 Razón Social: Logística Integral S.A.
+1.1.2 NIT: 900.123.456-7
+1.1.3 Sector: Transporte y Logística
+1.1.4 Fundación: 1995
+1.1.5 Sede Principal: Bogotá, Colombia
+1.1.6 Sedes Operativas: Medellín, Cali, Barranquilla, Cartagena
+1.1.7 Empleados: 850
+1.1.8 Flota Vehicular: 320 vehículos
+
+1.2 Estructura Organizacional
+1.2.1 CEO: María González Pérez
+1.2.2 Gerente General: Carlos Rodríguez López
+1.2.3 Director Operaciones: Ana Martínez Silva
+1.2.4 Director Comercial: Luis Hernández Castro
+1.2.5 Director Financiero: Patricia Vargas Ruiz
+1.2.6 Director RRHH: Roberto Sánchez Torres
+
+2. POSICIONES Y CARGOS
+
+2.1 Estructura por Departamentos
+
+2.1.1 Operaciones (280 empleados)
+2.1.1.1 Conductores: 180
+2.1.1.2 Auxiliares de carga: 45
+2.1.1.3 Supervisores de ruta: 25
+2.1.1.4 Coordinadores operativos: 15
+2.1.1.5 Mecánicos: 15
+
+2.1.2 Comercial y Ventas (120 empleados)
+2.1.2.1 Ejecutivos de cuenta: 35
+2.1.2.2 Representantes comerciales: 40
+2.1.2.3 Coordinadores comerciales: 20
+2.1.2.4 Analistas de mercado: 10
+2.1.2.5 Servicio al cliente: 15
+
+2.1.3 Administración y Finanzas (95 empleados)
+2.1.3.1 Contadores: 12
+2.1.3.2 Auxiliares contables: 18
+2.1.3.3 Analistas financieros: 8
+2.1.3.4 Tesorería: 6
+2.1.3.5 Facturación: 15
+2.1.3.6 Recursos humanos: 20
+2.1.3.7 Sistemas: 16
+
+2.1.4 Almacén y Bodega (355 empleados)
+2.1.4.1 Operarios de bodega: 280
+2.1.4.2 Supervisores de almacén: 35
+2.1.4.3 Coordinadores de inventario: 25
+2.1.4.4 Auxiliares administrativos: 15
+
+2.2 Niveles Salariales (Rangos mensuales en COP)
+2.2.1 Directores: $8.000.000 - $12.000.000
+2.2.2 Gerentes: $5.000.000 - $8.000.000
+2.2.3 Coordinadores: $3.500.000 - $5.000.000
+2.2.4 Supervisores: $2.800.000 - $4.000.000
+2.2.5 Ejecutivos/Analistas: $2.500.000 - $4.500.000
+2.2.6 Operarios: $1.200.000 - $2.500.000
+
+3. INVENTARIOS Y ALMACENAMIENTO
+
+3.1 Centros de Distribución
+
+3.1.1 CD Bogotá (Principal)
+3.1.1.1 Área total: 25.000 m²
+3.1.1.2 Capacidad: 45.000 posiciones pallet
+3.1.1.3 Ocupación promedio: 78%
+3.1.1.4 Productos almacenados: 15.200 SKUs
+
+3.1.2 CD Medellín
+3.1.2.1 Área total: 18.000 m²
+3.1.2.2 Capacidad: 32.000 posiciones pallet
+3.1.2.3 Ocupación promedio: 82%
+3.1.2.4 Productos almacenados: 11.800 SKUs
+
+3.1.3 CD Cali
+3.1.3.1 Área total: 12.500 m²
+3.1.3.2 Capacidad: 22.000 posiciones pallet
+3.1.3.3 Ocupación promedio: 75%
+3.1.3.4 Productos almacenados: 8.900 SKUs
+
+3.1.4 CD Barranquilla
+3.1.4.1 Área total: 9.800 m²
+3.1.4.2 Capacidad: 18.000 posiciones pallet
+3.1.4.3 Ocupación promedio: 68%
+3.1.4.4 Productos almacenados: 6.500 SKUs
+
+3.2 Tipos de Mercancía
+
+3.2.1 Productos de Consumo Masivo (40%)
+3.2.1.1 Alimentos no perecederos
+3.2.1.2 Productos de aseo y limpieza
+3.2.1.3 Bebidas
+3.2.1.4 Productos farmacéuticos
+
+3.2.2 Electrodomésticos y Electrónicos (25%)
+3.2.2.1 Línea blanca
+3.2.2.2 Tecnología
+3.2.2.3 Componentes electrónicos
+
+3.2.3 Textiles y Confecciones (20%)
+3.2.3.1 Ropa y calzado
+3.2.3.2 Accesorios
+3.2.3.3 Productos de hogar
+
+3.2.4 Otros (15%)
+3.2.4.1 Repuestos automotrices
+3.2.4.2 Materiales de construcción
+3.2.4.3 Productos químicos
+
+3.3 Rotación de Inventario
+3.3.1 Productos A (alta rotación): 65% - 12-15 rotaciones/año
+3.3.2 Productos B (media rotación): 25% - 6-8 rotaciones/año
+3.3.3 Productos C (baja rotación): 10% - 2-4 rotaciones/año
+
+4. FACTURACIÓN Y VENTAS
+
+4.1 Ingresos por Servicios
+
+4.1.1 Almacenamiento y Custodia (45% de ingresos)
+4.1.1.1 Tarifa básica: $2.800/pallet/mes
+4.1.1.2 Servicios especiales: $150.000 - $850.000/mes
+4.1.1.3 Ingresos mensuales: $2.850.000.000
+
+4.1.2 Transporte y Distribución (35% de ingresos)
+4.1.2.1 Transporte nacional: $180/kg
+4.1.2.2 Distribución urbana: $12.500/entrega
+4.1.2.3 Ingresos mensuales: $2.217.500.000
+
+4.1.3 Servicios de Valor Agregado (20% de ingresos)
+4.1.3.1 Maquilas y reempaque: $85.000/hora
+4.1.3.2 Cross-docking: $4.200/pallet
+4.1.3.3 Etiquetado y marcado: $2.100/unidad
+4.1.3.4 Ingresos mensuales: $1.267.000.000
+
+4.2 Facturación Mensual Promedio
+4.2.1 Total mensual: $6.334.500.000
+4.2.2 Total anual: $76.014.000.000
+
+4.3 Principales Clientes (% de facturación)
+4.3.1 Grupo Éxito: 18%
+4.3.2 Unilever Colombia: 15%
+4.3.3 Alpina S.A.: 12%
+4.3.4 Coca-Cola FEMSA: 10%
+4.3.5 Colgate-Palmolive: 8%
+4.3.6 P&G Colombia: 7%
+4.3.7 Nestlé: 6%
+4.3.8 Johnson & Johnson: 5%
+4.3.9 Otros clientes medianos: 19%
+
+4.4 Evolución Ventas (Últimos 12 meses)
+4.4.1 Enero 2025: $6.120.000.000
+4.4.2 Febrero 2025: $6.450.000.000
+4.4.3 Marzo 2025: $6.780.000.000
+4.4.4 Abril 2025: $6.890.000.000
+4.4.5 Mayo 2025: $7.120.000.000
+4.4.6 Junio 2025: $7.350.000.000
+4.4.7 Julio 2025: $6.980.000.000
+4.4.8 Agosto 2025: $6.750.000.000
+4.4.9 Septiembre 2025: $6.334.500.000 (proyectado)
+
+5. INDICADORES OPERACIONALES
+
+5.1 KPIs de Almacén
+5.1.1 Precisión de inventario: 99.2%
+5.1.2 Tiempo promedio de despacho: 24 horas
+5.1.3 Productividad por operario: 85 cajas/hora
+5.1.4 Nivel de servicio: 98.5%
+5.1.5 Rotación de personal: 12% anual
+
+5.2 KPIs de Transporte
+5.2.1 On-time delivery: 94.8%
+5.2.2 Costo por km: $2.850
+5.2.3 Utilización de flota: 87%
+5.2.4 Siniestralidad: 0.3% de la carga
+5.2.5 Consumo combustible: 32 km/galón promedio
+
+5.3 KPIs Financieros
+5.3.1 Margen EBITDA: 18.5%
+5.3.2 Margen neto: 8.2%
+5.3.3 ROE: 15.8%
+5.3.4 Rotación de cartera: 45 días promedio
+5.3.5 Liquidez corriente: 2.1
+
+6. COSTOS OPERACIONALES
+
+6.1 Estructura de Costos Mensuales
+6.1.1 Nómina y prestaciones: $1.850.000.000 (29.2%)
+6.1.2 Combustibles: $890.000.000 (14.1%)
+6.1.3 Mantenimiento flota: $425.000.000 (6.7%)
+6.1.4 Arriendos y servicios: $380.000.000 (6.0%)
+6.1.5 Seguros y pólizas: $285.000.000 (4.5%)
+6.1.6 Depreciación: $320.000.000 (5.1%)
+6.1.7 Otros gastos operacionales: $680.000.000 (10.7%)
+6.1.8 Gastos administrativos: $485.000.000 (7.7%)
+6.1.9 Total costos: $5.315.000.000
+
+6.2 Utilidad Operacional
+6.2.1 Ingresos totales: $6.334.500.000
+6.2.2 Costos operacionales: $5.315.000.000
+6.2.3 Utilidad bruta: $1.019.500.000
+6.2.4 Margen bruto: 16.1%
+
+7. PROYECCIONES 2025
+
+7.1 Metas de Crecimiento
+7.1.1 Incremento en ventas: 12%
+7.1.2 Nuevos clientes objetivo: 25
+7.1.3 Expansión de flota: 45 vehículos nuevos
+7.1.4 Ampliación CD Bogotá: +8.000 m²
+7.1.5 Apertura nuevo CD en Bucaramanga
+
+7.2 Inversiones Planificadas
+7.2.1 Tecnología WMS: $850.000.000
+7.2.2 Renovación flota: $2.400.000.000
+7.2.3 Infraestructura: $1.200.000.000
+7.2.4 Capacitación personal: $180.000.000
+
+8. ANÁLISIS COMPETITIVO
+
+8.1 Principales Competidores
+8.1.1 DHL Supply Chain Colombia
+8.1.2 Almaviva S.A.
+8.1.3 Coordinadora Mercantil
+8.1.4 TCC (Operador Logístico)
+8.1.5 Servientrega Logística
+
+8.2 Ventajas Competitivas
+8.2.1 Red de distribución nacional consolidada
+8.2.2 Tecnología de punta en gestión de inventarios
+8.2.3 Experiencia de 30 años en el mercado
+8.2.4 Certificaciones ISO 9001, ISO 14001
+8.2.5 Alianzas estratégicas con grandes marcas
+
+9. RIESGOS Y OPORTUNIDADES
+
+9.1 Principales Riesgos
+9.1.1 Volatilidad del precio del combustible
+9.1.2 Cambios en regulación tributaria
+9.1.3 Competencia de operadores internacionales
+9.1.4 Situación económica del país
+
+9.2 Oportunidades
+9.2.1 Crecimiento del e-commerce
+9.2.2 Expansión a mercados internacionales
+9.2.3 Desarrollo de servicios especializados
+9.2.4 Automatización de procesos
+
+10. CONTACTOS CLAVE
+
+10.1 Directivos
+10.1.1 CEO: mgonzalez@logintegral.com / Tel: +57 1 345-6789
+10.1.2 Gerente General: crodriguez@logintegral.com / Tel: +57 1 345-6790
+10.1.3 Director Comercial: lhernandez@logintegral.com / Tel: +57 1 345-6791
+
+10.2 Coordinadores por Ciudad
+10.2.1 Bogotá: jprieto@logintegral.com / Tel: +57 1 345-6792
+10.2.2 Medellín: asanchez@logintegral.com / Tel: +57 4 234-5678
+10.2.3 Cali: mvazquez@logintegral.com / Tel: +57 2 567-8901
+10.2.4 Barranquilla: rmorales@logintegral.com / Tel: +57 5 890-1234
+
+=====================================================================
+FIN DEL ARCHIVO - LOGÍSTICA INTEGRAL S.A.
+Para consultas adicionales contactar a: info@logintegral.com
+=====================================================================
